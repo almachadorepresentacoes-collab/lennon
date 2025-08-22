@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casino Lennon 🎰</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #1a0033, #000);
+      color: white;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    header {
+      padding: 30px 20px;
+    }
+
+    header img {
+      max-width: 280px;
+      width: 90%;
+    }
+
+    .highlight {
+      color: #FFD700;
+      font-weight: bold;
+      margin: 15px 0;
+      font-size: 1.3rem;
+      text-transform: uppercase;
+    }
+
+    .bonus {
+      font-size: 2rem;
+      font-weight: bold;
+      margin: 25px 0;
+      color: #FFD700;
+      text-shadow: 0px 0px 12px rgba(255,215,0,0.7);
+      animation: glow 2s ease-in-out infinite;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #FFD700; }
+      50% { text-shadow: 0 0 20px #FFD700; }
+      100% { text-shadow: 0 0 5px #FFD700; }
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 18px 35px;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 25px 0;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+      animation: pulse 1.8s infinite;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebe5b;
+      transform: scale(1.08);
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+
+    .proof {
+      margin: 20px auto;
+      padding: 12px 25px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      display: inline-block;
+      font-size: 1rem;
+    }
+
+    .reviews {
+      font-style: italic;
+      margin: 20px 0;
+      opacity: 0.9;
+    }
+
+    footer {
+      background: #FFD700;
+      color: black;
+      padding: 15px;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo -->
+  <header>
+    <img src="img.jpg" alt="Casino Lennon">
+    <div class="highlight">✔ Plataforma 100% Verificada</div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main>
+    <div class="bonus">🔥 Regístrate y juega con $50.000 en bonos de bienvenida!</div>
+
+    <a href="https://wa.me/5491131008907" class="btn-whatsapp">
+      👉 Reclamar Bono en WhatsApp
+    </a>
+
+    <div class="proof">+10.000 jugadores ganando todos los días 🎯</div>
+    <div class="reviews">⭐⭐⭐⭐⭐ “Excelente experiencia” – 4.9/5 en Trustpilot</div>
+  </main>
+
+  <!-- Rodapé fixo -->
+  <footer>
+    🎰 Bono Activo – Solícitalo ahora por WhatsApp
+  </footer>
+</body>
+</html>
